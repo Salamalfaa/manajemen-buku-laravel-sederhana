@@ -1,0 +1,350 @@
+{
+  "generated_at": "2026-11-28T04:44:36.646Z",
+  "base_url": "http://127.0.0.1:8000",
+  "role": "PUBLIC",
+  "method": "Playwright read-only crawler (link traversal, tanpa submit form)",
+  "max_pages": 30,
+  "skip_patterns": [
+    "logout",
+    "keluar",
+    "delete",
+    "hapus",
+    "destroy",
+    "remove"
+  ],
+  "unvisited_in_queue": [],
+  "pages": [
+    {
+      "page_id": "P001",
+      "role": "PUBLIC",
+      "requested_url": "http://127.0.0.1:8000/",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/",
+      "redirected": false,
+      "title": "Ruang Baca · Manajemen buku",
+      "headings": [
+        "H1: Manajemen buku, dalam satu ruang.",
+        "H2: Semua yang dibutuhkan, tanpa terasa rumit.",
+        "H3: Katalog yang praktis",
+        "H3: Akses sesuai peran",
+        "H3: Keamanan berlapis"
+      ],
+      "navigation": [
+        {
+          "text": "Ruang Baca Manajemen perpustakaan",
+          "href": "http://127.0.0.1:8000"
+        },
+        {
+          "text": "Tentang aplikasi",
+          "href": "#tentang"
+        },
+        {
+          "text": "Masuk",
+          "href": "http://127.0.0.1:8000/login"
+        },
+        {
+          "text": "Buat akun",
+          "href": "http://127.0.0.1:8000/register"
+        }
+      ],
+      "links": [
+        {
+          "text": "Ruang Baca Manajemen perpustakaan",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Tentang aplikasi",
+          "href": "http://127.0.0.1:8000/#tentang"
+        },
+        {
+          "text": "Masuk",
+          "href": "http://127.0.0.1:8000/login"
+        },
+        {
+          "text": "Buat akun",
+          "href": "http://127.0.0.1:8000/register"
+        },
+        {
+          "text": "Jelajahi koleksi",
+          "href": "http://127.0.0.1:8000/login"
+        },
+        {
+          "text": "Kenali Ruang Baca",
+          "href": "http://127.0.0.1:8000/#tentang"
+        },
+        {
+          "text": "Ruang Baca",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Masuk ke perpustakaan",
+          "href": "http://127.0.0.1:8000/login"
+        }
+      ],
+      "forms": [],
+      "buttons": [],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P001_PUBLIC_home.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P002",
+      "role": "PUBLIC",
+      "requested_url": "http://127.0.0.1:8000/login",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/login",
+      "redirected": false,
+      "title": "Masuk · Ruang Baca",
+      "headings": [
+        "H1: Selamat datang kembali"
+      ],
+      "navigation": [],
+      "links": [
+        {
+          "text": "Ruang Baca Perpustakaan digital",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Lupa password?",
+          "href": "http://127.0.0.1:8000/forgot-password"
+        },
+        {
+          "text": "Daftar sekarang",
+          "href": "http://127.0.0.1:8000/register"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/login",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "email",
+              "id": "email",
+              "label": "Alamat email",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "nama@email.com"
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password",
+              "id": "password",
+              "label": "Password",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Masukkan password"
+            },
+            {
+              "tag": "input",
+              "type": "checkbox",
+              "name": "remember",
+              "id": "remember_me",
+              "label": "Ingat saya",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Masuk ke workspace"
+          ]
+        }
+      ],
+      "buttons": [
+        "Masuk ke workspace"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P002_PUBLIC_login.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P003",
+      "role": "PUBLIC",
+      "requested_url": "http://127.0.0.1:8000/register",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/register",
+      "redirected": false,
+      "title": "Masuk · Ruang Baca",
+      "headings": [
+        "H1: Buat akun baru"
+      ],
+      "navigation": [],
+      "links": [
+        {
+          "text": "Ruang Baca Perpustakaan digital",
+          "href": "http://127.0.0.1:8000/"
+        },
+        {
+          "text": "Masuk",
+          "href": "http://127.0.0.1:8000/login"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/register",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "name",
+              "id": "name",
+              "label": "Nama lengkap",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Nama Anda"
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "email",
+              "id": "email",
+              "label": "Alamat email",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "nama@email.com"
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password",
+              "id": "password",
+              "label": "Password",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Buat password"
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password_confirmation",
+              "id": "password_confirmation",
+              "label": "Konfirmasi password",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Ulangi password"
+            }
+          ],
+          "buttons": [
+            "Buat akun"
+          ]
+        }
+      ],
+      "buttons": [
+        "Buat akun"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P003_PUBLIC_register.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P004",
+      "role": "PUBLIC",
+      "requested_url": "http://127.0.0.1:8000/forgot-password",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://127.0.0.1:8000/forgot-password",
+      "redirected": false,
+      "title": "Reset password · Ruang Baca",
+      "headings": [
+        "H1: Reset password"
+      ],
+      "navigation": [],
+      "links": [
+        {
+          "text": "Ruang Baca Perpustakaan digital",
+          "href": "http://127.0.0.1:8000/"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/forgot-password",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "email",
+              "id": "email",
+              "label": "Alamat email",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Kirim permintaan reset"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "POST",
+          "action": "http://127.0.0.1:8000/forgot-password/password",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password",
+              "id": "new_password",
+              "label": "Password baru",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": "password_confirmation",
+              "id": "new_password_confirmation",
+              "label": "Konfirmasi password baru",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "Simpan password baru"
+          ]
+        }
+      ],
+      "buttons": [
+        "Kirim permintaan reset"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P004_PUBLIC_forgot-password.png",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  ]
+}
